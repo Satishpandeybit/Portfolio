@@ -57,4 +57,4 @@ VITE_API_URL=http://localhost:5000/api
 ## Contact
 
 Satish Pandey  
-satishpandeycpj@gmail.com
+ bitbycloud@gmail.com
